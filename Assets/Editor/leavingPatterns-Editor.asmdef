@@ -1,0 +1,10 @@
+{
+  "name": "leavingPatterns-Editor",
+  "references": [
+    "leavingPatterns"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
